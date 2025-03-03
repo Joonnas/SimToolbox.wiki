@@ -5,3 +5,4 @@
     * [The property class](https://github.com/Joonnas/SimToolbox/wiki/The_property_class)
     * [Building the project](https://github.com/Joonnas/SimToolbox/wiki/Building)
 * Using the program
+* [Contributing](https://github.com/Joonnas/SimToolbox/wiki/Contributing)

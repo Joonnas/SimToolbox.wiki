@@ -1,3 +1,3 @@
 Welcome to the SimToolbox wiki! Here you will find all information about the project's infrastructure, as well as about how to use the project itself.
 
-SimToolbox (short for Simulation Toolbox) is a project made for the course 253045a FX Simulation in the Master's course "Audiovisual Media Creation and Technology" at the Stuttgart Media University (HdM). If you have suggestions or want to contribute please refer to [Contribute].
+SimToolbox (short for Simulation Toolbox) is a project made for the course 253045a FX Simulation in the Master's course "Audiovisual Media Creation and Technology" at the Stuttgart Media University (HdM). If you have suggestions or want to contribute please refer to [Contributing](https://github.com/Joonnas/SimToolbox/wiki/Contributing).
