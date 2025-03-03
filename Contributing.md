@@ -5,6 +5,9 @@ If you want to contribute to this project you can find some ways how to do so in
 # Bug reporting
 If you found a bug or have some suggestions how to improve the application you can open an issue in the issue tab. You can also use an issue template if you have no clue what to write in it.
 
+# Feature request
+If there you think there is some content missing which is not already stated in the [Planned features](https://github.com/Joonnas/SimToolbox/wiki/Planned_features) page, you can also open a new issue.
+
 # Improving existing code
 tbd
 
