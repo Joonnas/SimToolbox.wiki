@@ -4,6 +4,8 @@ This program was started as a tutorial for the course 253045a FX Simulation in t
 
 Of course also this program needs to be studied at first so that one knows how to navigate through it. Since it is a very small program however this shouldn't take as long as learning any other possibility mentioned.
 
+Please keep in mind that this program is very far from finished. A lot of the conecepts are not yet implemented, the UI is not yet good and the performance can be improved in many areas. If you want to contribute to this project, please refer to the [Contributing](https://github.com/Joonnas/SimToolbox/wiki/Contributing) page and look at the [planned features](https://github.com/Joonnas/SimToolbox/wiki/Planned_features)
+
 # How to use this project
 
 ## If you want to play around with simulations
