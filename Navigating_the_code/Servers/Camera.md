@@ -1,0 +1,1 @@
+The Camera singleton is needed to be able to move through the world and computing the viewport by computing the correct projection matrix

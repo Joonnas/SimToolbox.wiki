@@ -5,7 +5,7 @@
     * Simulation Elements
         * [ParticleEmitter](https://github.com/Joonnas/SimToolbox/wiki/ParticleEmitter)
         * [Boids](https://github.com/Joonnas/SimToolbox/wiki/Boids)
-        * [CollissionShape](https://github.com/Joonnas/SimToolbox/wiki/CollissionShape)
+        * [CollisionShape](https://github.com/Joonnas/SimToolbox/wiki/CollisionShape)
     * Servers
         * [DrawPen](https://github.com/Joonnas/SimToolbox/wiki/DrawPen)
         * [Camera](https://github.com/Joonnas/SimToolbox/wiki/Camera)

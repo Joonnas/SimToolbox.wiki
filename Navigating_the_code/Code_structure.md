@@ -42,7 +42,7 @@ The Simulation Elements handle their own rendering and computation of their beha
 There are the following Simulation Elements available:
 - [ParticleEmitter](https://github.com/Joonnas/SimToolbox/wiki/ParticleEmitter)
 - [Boids](https://github.com/Joonnas/SimToolbox/wiki/Boids)
-- [CollissionShape](https://github.com/Joonnas/SimToolbox/wiki/CollissionShape)
+- [CollisionShape](https://github.com/Joonnas/SimToolbox/wiki/CollisionShape)
 
 
 # Servers

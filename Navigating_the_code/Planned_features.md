@@ -19,6 +19,7 @@
 - dedicated 2D renderer (instead of creating shapes for every instance)
 - 3D renderer
 - Render the viewport onto an FrameBufferObject (FBO) and let ImGUI render the FBO
+- More drawing capabilities in the DrawPen (e.g. drawing circles)
 
 # Design
 - Better UI
