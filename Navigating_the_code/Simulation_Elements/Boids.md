@@ -1,0 +1,3 @@
+Similar like the [ParticleEmitter](https://github.com/Joonnas/SimToolbox/wiki/ParticleEmitter) the Boids are simple particles. However, instead of simply add forces the boids interact with each other using the seperate, align and cohese functions. To interact with its surrounding a QTree (QuadTree) is used and updated every 0.2 seconds.
+
+The render function also adds debug drawing possibilities after the boids are rendered.

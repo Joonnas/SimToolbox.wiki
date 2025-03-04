@@ -12,6 +12,8 @@
 - Shallow water simulations
 - SPH Simulation
 - Lattice Boltzmann Simulation
+- Add implicit simulation calculations (e.g. implicit Euler for ParticleEmitter)
+- Boids: Add different viewing areas (especially circle and arcs)
 
 # Tech
 - dedicated 2D renderer (instead of creating shapes for every instance)
