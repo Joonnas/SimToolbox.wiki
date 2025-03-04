@@ -23,3 +23,9 @@
 
 # Design
 - Better UI
+
+# Other
+- Predefined setups for exercises
+
+# Known bugs
+- The IDs for DearImGUI have duplicates

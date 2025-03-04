@@ -13,5 +13,5 @@
     * [The property class](https://github.com/Joonnas/SimToolbox/wiki/The_property_class)
     * [Building the project](https://github.com/Joonnas/SimToolbox/wiki/Building)
     * [Planned features](https://github.com/Joonnas/SimToolbox/wiki/Planned_features)
-* Using the program
+* [Using the program](https://github.com/Joonnas/SimToolbox/wiki/Using_the_program)
 * [Contributing](https://github.com/Joonnas/SimToolbox/wiki/Contributing)
